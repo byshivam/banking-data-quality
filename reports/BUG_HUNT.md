@@ -1,6 +1,6 @@
 # Results
 
-_Last run: 29 Nov 2026 02:41 UTC_
+_Last run: 30 Nov 2026 02:59 UTC_
 
 **Data quality score:** 98.86 / 100 (worst day 2026-09-17: 96.18).  
 **Quality rules:** 12/12 flag exactly the injected defects (no misses, no false positives).  
